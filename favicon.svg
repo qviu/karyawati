@@ -2,20 +2,20 @@
   <title>Maskot Karyawati</title>
   <defs>
     <clipPath id="kw-c"><circle cx="100" cy="100" r="96"/></clipPath>
-    <clipPath id="kw-el"><path d="M75 90Q85 79.5 95 88.5Q85 101 75 90z"/></clipPath>
-    <clipPath id="kw-er"><path d="M125 90Q115 79.5 105 88.5Q115 101 125 90z"/></clipPath>
+    <clipPath id="kw-el"><path d="M73.5 92Q85 77 96.5 90Q86 106 73.5 92z"/></clipPath>
+    <clipPath id="kw-er"><path d="M126.5 92Q115 77 103.5 90Q114 106 126.5 92z"/></clipPath>
     <linearGradient id="kw-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcebf3"/><stop offset="1" stop-color="#f1cde0"/></linearGradient>
-    <linearGradient id="kw-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#55303f"/><stop offset="1" stop-color="#26141d"/></linearGradient>
-    <linearGradient id="kw-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8d2b3"/><stop offset="1" stop-color="#efbd98"/></linearGradient>
+    <linearGradient id="kw-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5541"/><stop offset="1" stop-color="#4e2c23"/></linearGradient>
+    <linearGradient id="kw-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9d5b7"/><stop offset="1" stop-color="#f0c09c"/></linearGradient>
     <linearGradient id="kw-blazer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86356a"/><stop offset="1" stop-color="#6a2650"/></linearGradient>
   </defs>
   <circle cx="100" cy="100" r="98" fill="#7a2e5c"/>
   <g clip-path="url(#kw-c)">
     <rect width="200" height="200" fill="url(#kw-bg)"/>
-    <!-- rambut belakang, panjang bergelombang -->
+    <!-- rambut belakang sebahu -->
     <path d="M56 84C53 46 76 28 102 28C130 28 148 48 146 84C145 100 148 114 154 125C158 134 152 141 143 139C136 137 131 132 128 126Q100 116 72 126C69 132 64 137 57 139C48 141 42 134 46 125C52 114 57 100 56 84Z" fill="url(#kw-hair)"/>
     <!-- leher -->
-    <path d="M90 118h20v30H90z" fill="#eab48f"/>
+    <path d="M90 118h20v30H90z" fill="#ecb792"/>
     <path d="M90 122q10 10 20 0v8q-10 6-20 0z" fill="#d99f7b" opacity=".7"/>
     <!-- blazer dan kemeja -->
     <path d="M26 206c4-38 30-58 74-60 44 2 70 22 74 60z" fill="url(#kw-blazer)"/>
@@ -23,33 +23,36 @@
     <path d="M86 146l14 28-8 8-16-30zM114 146l-14 28 8 8 16-30z" fill="#5a1f44"/>
     <circle cx="139" cy="172" r="4.5" fill="#f3c242"/>
     <!-- telinga dan anting mutiara -->
-    <ellipse cx="63.5" cy="93" rx="5" ry="8" fill="#efbd98"/>
-    <ellipse cx="136.5" cy="93" rx="5" ry="8" fill="#efbd98"/>
-    <circle cx="63.5" cy="103.5" r="3" fill="#fffaf2" stroke="#e7d6c3" stroke-width=".8"/>
-    <circle cx="136.5" cy="103.5" r="3" fill="#fffaf2" stroke="#e7d6c3" stroke-width=".8"/>
-    <!-- wajah oval -->
+    <ellipse cx="63.5" cy="94" rx="5" ry="8" fill="#f0c09c"/>
+    <ellipse cx="136.5" cy="94" rx="5" ry="8" fill="#f0c09c"/>
+    <circle cx="63.5" cy="104.5" r="3" fill="#fffaf2" stroke="#e7d6c3" stroke-width=".8"/>
+    <circle cx="136.5" cy="104.5" r="3" fill="#fffaf2" stroke="#e7d6c3" stroke-width=".8"/>
+    <!-- wajah bulat chubby -->
     <path d="M64 84c0-26 16-42 36-42s36 16 36 42c0 17-4 28-11 36-7 8-15 11-25 11s-18-3-25-11c-7-8-11-19-11-36z" fill="url(#kw-skin)"/>
-    <!-- rambut depan, belahan samping -->
-    <path d="M57 90C53 50 77 32 104 32c27 0 45 20 41 56-5-19-15-31-28-36-12 12-31 21-53 23-3 4-6 9-7 15z" fill="url(#kw-hair)"/>
-    <path d="M63 82c-4 14-3 28 2 40-7-6-10-19-8-36z" fill="url(#kw-hair)"/>
-    <path d="M82 40c12-5 30-4 42 6" stroke="#8a5a72" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".55"/>
-    <!-- alis melengkung tipis -->
-    <path d="M76 78.5q9-7 19-2.5M105 76q10-4.5 19 2.5" stroke="#3a2130" stroke-width="2.1" fill="none" stroke-linecap="round"/>
-    <!-- mata almond -->
-    <path d="M75 90Q85 79.5 95 88.5Q85 101 75 90z" fill="#fff"/>
-    <path d="M125 90Q115 79.5 105 88.5Q115 101 125 90z" fill="#fff"/>
-    <g clip-path="url(#kw-el)"><circle cx="85.5" cy="90.6" r="5.4" fill="#6b3d2b"/><circle cx="85.5" cy="90.6" r="2.5" fill="#1d0f15"/><circle cx="87.3" cy="88.6" r="1.6" fill="#fff"/></g>
-    <g clip-path="url(#kw-er)"><circle cx="114.5" cy="90.6" r="5.4" fill="#6b3d2b"/><circle cx="114.5" cy="90.6" r="2.5" fill="#1d0f15"/><circle cx="116.3" cy="88.6" r="1.6" fill="#fff"/></g>
-    <path d="M74.5 90Q85 79 95.5 88.5M125.5 90Q115 79 104.5 88.5" stroke="#24131b" stroke-width="1.9" fill="none" stroke-linecap="round"/>
-    <path d="M75 89.6q-3-1-5.2-3.4M125 89.6q3-1 5.2-3.4" stroke="#24131b" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M77 83.5q8-4.5 16 0M123 83.5q-8-4.5-16 0" stroke="#c98fa6" stroke-width="1.2" fill="none" opacity=".4" stroke-linecap="round"/>
-    <!-- hidung, pipi, bibir -->
-    <path d="M101.5 95q2 7-1.5 10" stroke="#d1987a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-    <ellipse cx="76" cy="106" rx="9.5" ry="5" fill="#ee8fb0" opacity=".42"/>
-    <ellipse cx="124" cy="106" rx="9.5" ry="5" fill="#ee8fb0" opacity=".42"/>
-    <path d="M89.5 113q4.5-3.5 8-2q2.5 1 5 0q3.5-1.5 8 2q-10.5 2.6-21 0z" fill="#b5375f"/>
-    <path d="M89.5 113q10.5 2.6 21 0q-3.5 7-10.5 7t-10.5-7z" fill="#d4577f"/>
-    <ellipse cx="102" cy="117" rx="3" ry="1.2" fill="#fff" opacity=".35"/>
-    <path d="M89.6 113.1q-1.9-.4-2.9-2M110.4 113.1q1.9-.4 2.9-2" stroke="#b5375f" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    <!-- poni rata dan helai samping -->
+    <path d="M58 90C53 50 76 31 102 31C128 31 148 50 142 90C139 82 137 75 135 69C128 75 118 75 111 71C104 75 93 76 86 71C79 75 70 75 65 69C63 75 61 82 58 90Z" fill="url(#kw-hair)"/>
+    <path d="M63 80c-4 14-3 28 2 40-7-6-10-19-8-36zM137 80c4 14 3 28-2 40 7-6 10-19 8-36z" fill="url(#kw-hair)"/>
+    <path d="M78 40c14-6 32-5 44 4" stroke="#c08a70" stroke-width="2.8" fill="none" stroke-linecap="round" opacity=".6"/>
+    <!-- alis lembut -->
+    <path d="M77 80.5q8-4.5 16-1.5M107 79q8-3 16 1.5" stroke="#5a3428" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+    <!-- mata besar berbinar -->
+    <path d="M73.5 92Q85 77 96.5 90Q86 106 73.5 92z" fill="#fff"/>
+    <path d="M126.5 92Q115 77 103.5 90Q114 106 126.5 92z" fill="#fff"/>
+    <g clip-path="url(#kw-el)"><circle cx="85.5" cy="91.5" r="7" fill="#6e4130"/><circle cx="85.5" cy="91.5" r="3.3" fill="#1d0f15"/><circle cx="88" cy="88.6" r="2.2" fill="#fff"/><circle cx="83" cy="94.5" r="1" fill="#fff" opacity=".85"/></g>
+    <g clip-path="url(#kw-er)"><circle cx="114.5" cy="91.5" r="7" fill="#6e4130"/><circle cx="114.5" cy="91.5" r="3.3" fill="#1d0f15"/><circle cx="117" cy="88.6" r="2.2" fill="#fff"/><circle cx="112" cy="94.5" r="1" fill="#fff" opacity=".85"/></g>
+    <path d="M73 92Q85 76.5 97 90M127 92Q115 76.5 103 90" stroke="#24131b" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M73.6 91.4q-2.6-.8-4.4-3M126.4 91.4q2.6-.8 4.4-3" stroke="#24131b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <!-- hidung mungil, pipi -->
+    <path d="M100.6 100.5q1.8 3-1.2 4.4" stroke="#d1987a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="75" cy="107" rx="9.5" ry="5.5" fill="#ef8db0" opacity=".45"/>
+    <ellipse cx="125" cy="107" rx="9.5" ry="5.5" fill="#ef8db0" opacity=".45"/>
+    <!-- senyum lebar -->
+    <g transform="translate(100 113) scale(.86) translate(-100 -113)">
+    <path d="M87 112.5Q100 115.5 113 112.5Q110 125 100 125T87 112.5z" fill="#9c2b52"/>
+    <path d="M88.6 113.4Q100 116.2 111.4 113.4L110.6 116.4Q100 118.8 89.4 116.4z" fill="#fff"/>
+    <path d="M93 121.5q7-3.5 14 0q-3 3.3-7 3.3t-7-3.3z" fill="#e2587f"/>
+    <path d="M87 112.5Q100 115.5 113 112.5Q110 125 100 125T87 112.5z" fill="none" stroke="#c2406a" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M86.6 112.6q-1.6-.2-2.6-1.6M113.4 112.6q1.6-.2 2.6-1.6" stroke="#c2406a" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    </g>
   </g>
 </svg>

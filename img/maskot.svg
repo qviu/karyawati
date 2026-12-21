@@ -4,35 +4,30 @@
     <clipPath id="kw-c"><circle cx="100" cy="100" r="96"/></clipPath>
     <clipPath id="kw-el"><path d="M75 90Q85 79.5 95 88.5Q85 101 75 90z"/></clipPath>
     <clipPath id="kw-er"><path d="M125 90Q115 79.5 105 88.5Q115 101 125 90z"/></clipPath>
-    <linearGradient id="kw-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcebf3"/><stop offset="1" stop-color="#f1cde0"/></linearGradient>
-    <linearGradient id="kw-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#55303f"/><stop offset="1" stop-color="#26141d"/></linearGradient>
+    <linearGradient id="kw-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7ec"/><stop offset="1" stop-color="#fbe2cc"/></linearGradient>
     <linearGradient id="kw-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8d2b3"/><stop offset="1" stop-color="#efbd98"/></linearGradient>
     <linearGradient id="kw-blazer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86356a"/><stop offset="1" stop-color="#6a2650"/></linearGradient>
+    <linearGradient id="kw-hijab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7a7c2"/><stop offset="1" stop-color="#c97498"/></linearGradient>
   </defs>
   <circle cx="100" cy="100" r="98" fill="#7a2e5c"/>
   <g clip-path="url(#kw-c)">
     <rect width="200" height="200" fill="url(#kw-bg)"/>
-    <!-- rambut belakang, panjang bergelombang -->
-    <path d="M58 82C55 46 78 28 102 28c28 0 47 20 43 56-2 20 8 34 6 54-2 16-10 24-20 26H70c-12-2-20-12-21-26-2-22 11-34 9-56z" fill="url(#kw-hair)"/>
-    <!-- leher -->
-    <path d="M90 118h20v30H90z" fill="#eab48f"/>
-    <path d="M90 122q10 10 20 0v8q-10 6-20 0z" fill="#d99f7b" opacity=".7"/>
-    <!-- blazer dan kemeja -->
-    <path d="M26 206c4-38 30-58 74-60 44 2 70 22 74 60z" fill="url(#kw-blazer)"/>
-    <path d="M86 146l14 28 14-28z" fill="#fff"/>
-    <path d="M86 146l14 28-8 8-16-30zM114 146l-14 28 8 8 16-30z" fill="#5a1f44"/>
-    <circle cx="139" cy="172" r="4.5" fill="#f3c242"/>
-    <!-- telinga dan anting mutiara -->
-    <ellipse cx="66.5" cy="92" rx="5" ry="8" fill="#efbd98"/>
-    <ellipse cx="133.5" cy="92" rx="5" ry="8" fill="#efbd98"/>
-    <circle cx="66.5" cy="102.5" r="3" fill="#fffaf2" stroke="#e7d6c3" stroke-width=".8"/>
-    <circle cx="133.5" cy="102.5" r="3" fill="#fffaf2" stroke="#e7d6c3" stroke-width=".8"/>
-    <!-- wajah oval -->
-    <path d="M67 82c0-25 15-40 33-40s33 15 33 40c0 24-13 44-33 48-20-4-33-24-33-48z" fill="url(#kw-skin)"/>
-    <!-- rambut depan, belahan samping -->
-    <path d="M60 88C56 50 78 32 104 32c26 0 42 20 38 54-5-18-14-30-26-35-12 12-30 20-50 22-3 4-5 9-6 15z" fill="url(#kw-hair)"/>
-    <path d="M66 80c-4 14-2 34 6 50-8-6-14-22-12-40z" fill="url(#kw-hair)"/>
-    <path d="M82 40c12-5 30-4 42 6" stroke="#8a5a72" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".55"/>
+    <!-- blazer -->
+    <path d="M24 206c4-40 30-60 76-62 46 2 72 22 76 62z" fill="url(#kw-blazer)"/>
+    <path d="M58 158l22 48h-9l-21-42zM142 158l-22 48h9l21-42z" fill="#5a1f44"/>
+    <circle cx="146" cy="178" r="4.5" fill="#f3c242"/>
+    <!-- hijab menjuntai -->
+    <path d="M100 30c34 0 50 24 50 56 0 20-2 30 6 46 10 5 16 11 18 20-20 16-46 22-74 24-28-2-54-8-74-24 2-9 8-15 18-20 8-16 6-26 6-46 0-32 16-56 50-56z" fill="url(#kw-hijab)"/>
+    <path d="M78 130q-8 16-32 20M122 130q8 16 32 20M93 142q-1 14-6 28M107 142q1 14 6 28" stroke="#b25d84" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/>
+    <path d="M62 62q-5 18-3 36" stroke="#f6d3e2" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55"/>
+    <!-- bayangan di bawah dagu -->
+    <ellipse cx="100" cy="133" rx="18" ry="5" fill="#a9527a" opacity=".3"/>
+    <!-- wajah dalam bingkai hijab -->
+    <path d="M66 86c0-24 16-32 34-32s34 8 34 32c0 22-14 42-34 46-20-4-34-24-34-46z" fill="url(#kw-skin)"/>
+    <!-- ciput (dalaman) -->
+    <path d="M65.5 82c0-20 16-29.5 34.5-29.5s34.5 9.5 34.5 29.5c-6-15-19-21-34.5-21s-28.5 6-34.5 21z" fill="#8f3d68"/>
+    <!-- peniti -->
+    <circle cx="127" cy="141" r="3.6" fill="#fffaf2" stroke="#e7d6c3" stroke-width=".8"/>
     <!-- alis melengkung tipis -->
     <path d="M76 78.5q9-7 19-2.5M105 76q10-4.5 19 2.5" stroke="#3a2130" stroke-width="2.1" fill="none" stroke-linecap="round"/>
     <!-- mata almond -->

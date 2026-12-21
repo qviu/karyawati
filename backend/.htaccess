@@ -1,0 +1,5 @@
+# Hanya chat.php yang boleh diakses dari web
+Options -Indexes
+<FilesMatch "^(composer\.(json|lock))$">
+  Require all denied
+</FilesMatch>

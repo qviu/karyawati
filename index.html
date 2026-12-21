@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Karyawati — Tanya AI tentang Kerja, Karier, dan Apa Saja</title>
+  <meta name="description" content="Karyawati: tempat bertanya apa saja kepada AI dalam bahasa Indonesia. Karier, CV, wawancara kerja, hak pekerja, keuangan, Excel, dan banyak lagi. Gratis.">
+  <meta name="theme-color" content="#7a2e5c">
+  <link rel="canonical" href="https://www.karyawati.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Karyawati — Tanya AI">
+  <meta property="og:description" content="Tanya apa saja kepada AI dalam bahasa Indonesia: karier, CV, wawancara kerja, hak pekerja, keuangan, dan lainnya.">
+  <meta property="og:url" content="https://www.karyawati.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./" aria-label="Karyawati, beranda">
+      <img src="favicon.svg" alt="" width="28" height="28">
+      <span>Karyawati</span>
+    </a>
+    <button id="newChat" class="ghost" type="button" hidden>+ Percakapan baru</button>
+  </header>
+
+  <main id="main">
+    <section id="welcome" class="welcome">
+      <h1>Mau tanya apa hari ini?</h1>
+      <p class="lead">Tanya apa saja kepada AI dalam bahasa Indonesia: urusan kerja, karier, keuangan, sampai pertanyaan sehari-hari.</p>
+      <div class="chips" id="chips">
+        <button type="button" data-q="Bantu saya menyusun CV untuk posisi staf administrasi. Saya lulusan SMK dan punya pengalaman 2 tahun.">📝 Susun CV</button>
+        <button type="button" data-q="Apa saja pertanyaan wawancara kerja yang sering muncul dan bagaimana cara menjawabnya dengan baik?">💼 Latihan wawancara</button>
+        <button type="button" data-q="Bagaimana cara menghitung THR untuk karyawan yang baru bekerja 7 bulan?">💰 Hitung THR</button>
+        <button type="button" data-q="Tuliskan surel sopan kepada atasan untuk mengajukan cuti tiga hari minggu depan.">✉️ Surel izin cuti</button>
+        <button type="button" data-q="Jelaskan cara memakai VLOOKUP di Excel dengan contoh sederhana.">📊 Rumus Excel</button>
+        <button type="button" data-q="Bagaimana cara mengatur gaji bulanan supaya bisa menabung dan tetap cukup untuk kebutuhan keluarga?">🏠 Atur gaji</button>
+      </div>
+    </section>
+
+    <section id="chat" class="chat" aria-live="polite"></section>
+  </main>
+
+  <footer class="composer">
+    <form id="form" autocomplete="off">
+      <label for="q" class="sr-only">Pertanyaan Anda</label>
+      <textarea id="q" rows="1" maxlength="6000" placeholder="Ketik pertanyaan Anda…" required></textarea>
+      <button id="send" type="submit" aria-label="Kirim">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>
+      </button>
+      <button id="stop" type="button" aria-label="Hentikan" hidden>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>
+      </button>
+    </form>
+    <p class="fine">Jawaban AI bisa keliru. Periksa kembali hal penting, dan jangan menuliskan data pribadi seperti NIK, nomor rekening, atau kata sandi.</p>
+  </footer>
+
+  <script src="config.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

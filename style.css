@@ -54,7 +54,8 @@ button { font: inherit; cursor: pointer; }
 
 main { flex: 1; width: 100%; max-width: var(--max); margin: 0 auto; padding: 16px; }
 
-.welcome { text-align: center; padding: 8vh 0 24px; }
+.welcome { text-align: center; padding: 5vh 0 24px; }
+.hero { display: block; margin: 0 auto 14px; filter: drop-shadow(0 6px 16px rgb(122 46 92 / .25)); }
 .welcome h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 8px; }
 .lead { color: var(--muted); margin: 0 auto 28px; max-width: 560px; }
 .chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; text-align: left; }
@@ -73,7 +74,7 @@ main { flex: 1; width: 100%; max-width: var(--max); margin: 0 auto; padding: 16p
   white-space: pre-wrap;
 }
 .msg.ai { align-self: stretch; }
-.msg.ai .who { font-size: .8rem; font-weight: 600; color: var(--brand-2); margin-bottom: 2px; }
+.msg.ai .who { display: flex; align-items: center; gap: 6px; font-size: .8rem; font-weight: 600; color: var(--brand-2); margin-bottom: 4px; }
 .msg.ai .body > :first-child { margin-top: 0; }
 .msg.ai .body > :last-child { margin-bottom: 0; }
 .msg.ai h2, .msg.ai h3, .msg.ai h4 { margin: 1em 0 .4em; line-height: 1.3; }

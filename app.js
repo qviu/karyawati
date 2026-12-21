@@ -123,7 +123,7 @@
   function addAI(text = "") {
     const d = document.createElement("div");
     d.className = "msg ai";
-    d.innerHTML = '<div class="who">Karyawati AI</div><div class="body"></div>';
+    d.innerHTML = '<div class="who"><img src="img/maskot.svg" alt="" width="22" height="22">Karyawati AI</div><div class="body"></div>';
     const body = d.querySelector(".body");
     if (text) body.innerHTML = md(text);
     else body.innerHTML = '<div class="typing" aria-label="Sedang mengetik"><span></span><span></span><span></span></div>';

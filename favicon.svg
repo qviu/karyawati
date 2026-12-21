@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#7a2e5c"/><path d="M14 18h36a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H30l-10 8v-8h-6a6 6 0 0 1-6-6V24a6 6 0 0 1 6-6z" fill="#fff"/><circle cx="23" cy="32" r="3.5" fill="#7a2e5c"/><circle cx="32" cy="32" r="3.5" fill="#7a2e5c"/><circle cx="41" cy="32" r="3.5" fill="#7a2e5c"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Maskot Karyawati">
+  <title>Maskot Karyawati</title>
+  <defs>
+    <clipPath id="c"><circle cx="100" cy="100" r="96"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde8f1"/><stop offset="1" stop-color="#f6cfe2"/></linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2a3a"/><stop offset="1" stop-color="#2c1822"/></linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="98" fill="#7a2e5c"/>
+  <g clip-path="url(#c)">
+    <rect width="200" height="200" fill="url(#bg)"/>
+    <!-- rambut belakang -->
+    <path d="M44 92C40 46 70 26 100 26s62 20 56 66c-2 22 8 38 4 58-4 16-22 18-34 14H74c-12 4-30 2-34-14-4-20 6-36 4-58z" fill="url(#hair)"/>
+    <!-- badan: blazer dan kemeja -->
+    <path d="M24 204c4-38 30-58 76-58s72 20 76 58z" fill="#7a2e5c"/>
+    <rect x="89" y="124" width="22" height="28" rx="8" fill="#eab48f"/>
+    <path d="M82 146l18 30 18-30z" fill="#fff"/>
+    <path d="M82 146l18 30-10 6-18-30zM118 146l-18 30 10 6 18-30z" fill="#5e2147"/>
+    <circle cx="137" cy="170" r="5" fill="#f3c242"/>
+    <!-- wajah -->
+    <ellipse cx="57" cy="100" rx="7" ry="10" fill="#f0bf9a"/>
+    <ellipse cx="143" cy="100" rx="7" ry="10" fill="#f0bf9a"/>
+    <circle cx="56" cy="113" r="3.4" fill="#f3c242"/>
+    <circle cx="144" cy="113" r="3.4" fill="#f3c242"/>
+    <path d="M58 88c0-30 18-46 42-46s42 16 42 46c0 30-18 50-42 50S58 118 58 88z" fill="#f6cba8"/>
+    <!-- poni -->
+    <path d="M54 94c-4-38 18-60 48-60 30 0 50 20 46 58-6-16-16-28-30-32-14 14-38 24-64 34z" fill="url(#hair)"/>
+    <path d="M108 40c14 2 28 12 34 28" stroke="#6b3f55" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+    <!-- alis -->
+    <path d="M75 81q9-6 18-1M107 80q9-5 18 1" stroke="#3a2130" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    <!-- mata -->
+    <ellipse cx="84" cy="97" rx="9" ry="10.5" fill="#fff"/>
+    <ellipse cx="116" cy="97" rx="9" ry="10.5" fill="#fff"/>
+    <circle cx="85" cy="99" r="7" fill="#3a2130"/>
+    <circle cx="115" cy="99" r="7" fill="#3a2130"/>
+    <circle cx="82.5" cy="96" r="2.6" fill="#fff"/>
+    <circle cx="112.5" cy="96" r="2.6" fill="#fff"/>
+    <path d="M74 92q10-9 20-2M126 92q-10-9-20-2" stroke="#2c1822" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M74 92l-5-4M75 95l-6-1M126 92l5-4M125 95l6-1" stroke="#2c1822" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- pipi, hidung, mulut -->
+    <ellipse cx="74" cy="115" rx="8" ry="4.5" fill="#f28fb4" opacity=".55"/>
+    <ellipse cx="126" cy="115" rx="8" ry="4.5" fill="#f28fb4" opacity=".55"/>
+    <path d="M100 106q-3 6 1 8" stroke="#d39272" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <path d="M87 121q13 14 26 0q-13 4-26 0z" fill="#c2306e"/>
+    <path d="M90 122.2q10 3 20 0l-1.4 2.6q-8.6 2-17.2 0z" fill="#fff"/>
+  </g>
+</svg>

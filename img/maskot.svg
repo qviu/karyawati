@@ -5,7 +5,7 @@
     <clipPath id="kw-el"><path d="M73.5 92Q85 77 96.5 90Q86 106 73.5 92z"/></clipPath>
     <clipPath id="kw-er"><path d="M126.5 92Q115 77 103.5 90Q114 106 126.5 92z"/></clipPath>
     <linearGradient id="kw-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcebf3"/><stop offset="1" stop-color="#f1cde0"/></linearGradient>
-    <linearGradient id="kw-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5541"/><stop offset="1" stop-color="#4e2c23"/></linearGradient>
+    <linearGradient id="kw-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b2c34"/><stop offset="1" stop-color="#120d11"/></linearGradient>
     <linearGradient id="kw-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9d5b7"/><stop offset="1" stop-color="#f0c09c"/></linearGradient>
     <linearGradient id="kw-blazer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86356a"/><stop offset="1" stop-color="#6a2650"/></linearGradient>
   </defs>
@@ -13,7 +13,7 @@
   <g clip-path="url(#kw-c)">
     <rect width="200" height="200" fill="url(#kw-bg)"/>
     <!-- rambut belakang sebahu -->
-    <path d="M56 84C53 46 76 28 102 28C130 28 148 48 146 84C145 100 148 114 154 125C158 134 152 141 143 139C136 137 131 132 128 126Q100 116 72 126C69 132 64 137 57 139C48 141 42 134 46 125C52 114 57 100 56 84Z" fill="url(#kw-hair)"/>
+    <path d="M56 84C53 46 76 28 102 28C130 28 148 48 146 84C145 106 154 124 156 146C158 164 160 180 149 192L130 192C128 176 126 154 126 136Q100 126 74 136C74 154 72 176 70 192L51 192C40 180 42 164 44 146C46 124 55 106 56 84Z" fill="url(#kw-hair)"/>
     <!-- leher -->
     <path d="M90 118h20v30H90z" fill="#ecb792"/>
     <path d="M90 122q10 10 20 0v8q-10 6-20 0z" fill="#d99f7b" opacity=".7"/>
@@ -21,7 +21,10 @@
     <path d="M26 206c4-38 30-58 74-60 44 2 70 22 74 60z" fill="url(#kw-blazer)"/>
     <path d="M86 146l14 28 14-28z" fill="#fff"/>
     <path d="M86 146l14 28-8 8-16-30zM114 146l-14 28 8 8 16-30z" fill="#5a1f44"/>
-    <circle cx="139" cy="172" r="4.5" fill="#f3c242"/>
+    <circle cx="150" cy="176" r="4.5" fill="#f3c242"/>
+    <!-- helai rambut tergerai di depan bahu -->
+    <path d="M60 94C53 120 62 140 58 160C56 172 60 182 66 190L80 191C74 177 77 163 75 149C73 135 70 123 72 112ZM140 94C147 120 138 140 142 160C144 172 140 182 134 190L120 191C126 177 123 163 125 149C127 135 130 123 128 112Z" fill="url(#kw-hair)"/>
+    <path d="M64 126c-2 14 1 24-1 34s1 18 5 25M136 126c2 14-1 24 1 34s-1 18-5 25" stroke="#5e4a56" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".7"/>
     <!-- telinga dan anting mutiara -->
     <ellipse cx="63.5" cy="94" rx="5" ry="8" fill="#f0c09c"/>
     <ellipse cx="136.5" cy="94" rx="5" ry="8" fill="#f0c09c"/>
@@ -32,9 +35,9 @@
     <!-- poni rata dan helai samping -->
     <path d="M58 90C53 50 76 31 102 31C128 31 148 50 142 90C139 82 137 75 135 69C128 75 118 75 111 71C104 75 93 76 86 71C79 75 70 75 65 69C63 75 61 82 58 90Z" fill="url(#kw-hair)"/>
     <path d="M63 80c-4 14-3 28 2 40-7-6-10-19-8-36zM137 80c4 14 3 28-2 40 7-6 10-19 8-36z" fill="url(#kw-hair)"/>
-    <path d="M78 40c14-6 32-5 44 4" stroke="#c08a70" stroke-width="2.8" fill="none" stroke-linecap="round" opacity=".6"/>
+    <path d="M78 40c14-6 32-5 44 4" stroke="#6e5a68" stroke-width="2.8" fill="none" stroke-linecap="round" opacity=".8"/>
     <!-- alis lembut -->
-    <path d="M77 80.5q8-4.5 16-1.5M107 79q8-3 16 1.5" stroke="#5a3428" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+    <path d="M77 80.5q8-4.5 16-1.5M107 79q8-3 16 1.5" stroke="#2a1a20" stroke-width="2.3" fill="none" stroke-linecap="round"/>
     <!-- mata besar berbinar -->
     <path d="M73.5 92Q85 77 96.5 90Q86 106 73.5 92z" fill="#fff"/>
     <path d="M126.5 92Q115 77 103.5 90Q114 106 126.5 92z" fill="#fff"/>

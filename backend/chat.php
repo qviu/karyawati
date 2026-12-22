@@ -23,19 +23,64 @@ use Anthropic\Core\Exceptions\RateLimitException;
 // ---------- Konfigurasi ----------
 // Berkas konfigurasi disimpan DI LUAR folder publik (satu tingkat di atas public_html),
 // supaya kunci API tidak pernah bisa diunduh dari web.
-// Dicari di folder induk document root (mis. /home/NAMAAKUN), baik chat.php ada di
-// public_html/api/ maupun di akar subdomain seperti api.karyawati.com/.
-$homeDir = !empty($_SERVER['DOCUMENT_ROOT']) ? dirname(realpath($_SERVER['DOCUMENT_ROOT']) ?: $_SERVER['DOCUMENT_ROOT']) : dirname(__DIR__, 2);
-$configFile = $homeDir . '/karyawati-config.php';
-if (!is_file($configFile)) {
-    $configFile = dirname(__DIR__, 2) . '/karyawati-config.php';
+// Dicari di beberapa lokasi yang umum di cPanel, termasuk folder rumah akun (/home/NAMAAKUN),
+// baik chat.php ada di public_html/api/, di public_html/api.karyawati.com/, maupun di
+// /home/NAMAAKUN/api.karyawati.com/.
+$searchDirs = [];
+if (!empty($_SERVER['DOCUMENT_ROOT'])) {
+    $docRoot = realpath($_SERVER['DOCUMENT_ROOT']) ?: $_SERVER['DOCUMENT_ROOT'];
+    $searchDirs[] = dirname($docRoot);
+    $searchDirs[] = dirname($docRoot, 2);
 }
-$config = is_file($configFile) ? (require $configFile) : [];
+$searchDirs[] = dirname(__DIR__);
+$searchDirs[] = dirname(__DIR__, 2);
+$searchDirs[] = dirname(__DIR__, 3);
+if (function_exists('posix_getpwuid') && function_exists('posix_geteuid')) {
+    $searchDirs[] = posix_getpwuid(posix_geteuid())['dir'] ?? null;
+}
+$searchDirs[] = $_SERVER['HOME'] ?? getenv('HOME') ?: null;
+if (preg_match('#^(/home\d*/[^/]+)/#', __DIR__ . '/', $m)) {
+    $searchDirs[] = $m[1];
+}
 
-$apiKey        = $config['api_key']          ?? getenv('ANTHROPIC_API_KEY') ?: null;
+$configFile = null;
+foreach (array_unique(array_filter($searchDirs)) as $dir) {
+    if (@is_file($dir . '/karyawati-config.php')) {
+        $configFile = $dir . '/karyawati-config.php';
+        break;
+    }
+}
+
+$config = [];
+$configProblem = null;
+if ($configFile === null && !getenv('ANTHROPIC_API_KEY')) {
+    $configProblem = 'berkas karyawati-config.php tidak ditemukan di folder rumah akun hosting';
+} else {
+    try {
+        $loaded = require $configFile;
+        if (is_array($loaded)) {
+            $config = $loaded;
+        } else {
+            $configProblem = 'isi karyawati-config.php tidak valid (harus diawali "<?php" dan berisi "return [ ... ];")';
+        }
+    } catch (\Throwable $e) {
+        $configProblem = 'karyawati-config.php berisi kesalahan penulisan: ' . $e->getMessage();
+    }
+}
+
+$apiKey = trim((string)($config['api_key'] ?? getenv('ANTHROPIC_API_KEY') ?: ''));
+if ($configProblem === null) {
+    if ($apiKey === '') {
+        $configProblem = 'kunci API di karyawati-config.php masih kosong';
+    } elseif (str_starts_with($apiKey, 'ISI-')) {
+        $configProblem = 'kunci API di karyawati-config.php masih berupa contoh "ISI-KUNCI-API-DI-SINI"';
+    } elseif (!str_starts_with($apiKey, 'sk-ant-')) {
+        $configProblem = 'kunci API di karyawati-config.php tidak dikenali (seharusnya diawali "sk-ant-")';
+    }
+}
 $limitPerHour  = (int)($config['limit_per_ip_per_hour'] ?? 30);
 $limitPerDay   = (int)($config['limit_total_per_day']   ?? 1000);
-$dataDir       = $config['data_dir'] ?? dirname($configFile) . '/karyawati-data';
+$dataDir       = $config['data_dir'] ?? ($configFile ? dirname($configFile) : sys_get_temp_dir()) . '/karyawati-data';
 
 const MAX_MESSAGES = 30;      // riwayat percakapan yang dikirim ke AI
 const MAX_CHARS    = 6000;    // panjang maksimum satu pesan
@@ -124,8 +169,8 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'OPTIONS') {
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
     fail(405, 'Gunakan metode POST.');
 }
-if (!$apiKey || str_starts_with($apiKey, 'ISI-')) {
-    fail(500, 'Layanan AI belum dikonfigurasi. Pemilik situs perlu mengisi kunci API.');
+if ($configProblem !== null) {
+    fail(500, 'Layanan AI belum dikonfigurasi: ' . $configProblem . '.');
 }
 
 $body = json_decode(file_get_contents('php://input') ?: '', true);

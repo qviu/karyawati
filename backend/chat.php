@@ -232,15 +232,14 @@ try {
     $client = new Client(apiKey: $apiKey);
 
     $stream = $client->beta->messages->createStream(
-        model: 'claude-opus-5-5',
-        maxTokens: 8000,
+        // Model hemat biaya. Haiku 5.5 tidak punya model pengganti otomatis bila menolak;
+        // penolakan ditangani di bawah (stop reason "refusal").
+        model: 'claude-haiku-5-5',
+        maxTokens: 4000,
         system: SYSTEM_PROMPT,
         messages: $messages,
         outputConfig: ['effort' => 'low'],
         cacheControl: ['type' => 'ephemeral'],
-        // Bila model menolak karena kebijakan keamanan, server mencoba model pengganti bawaan.
-        fallbacks: 'default',
-        betas: ['server-side-fallback-2026-07-01'],
     );
 
     $stopReason = null;
